@@ -1,0 +1,13 @@
+```python
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Find the sum of the numbers
+sum_of_numbers = sum(numbers)
+
+# Print the list of numbers and the sum
+print("List of numbers:", numbers)
+print("Sum of numbers:", sum_of_numbers)
+```
